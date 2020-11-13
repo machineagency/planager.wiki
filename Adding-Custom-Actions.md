@@ -1,4 +1,3 @@
-# Adding Custom Actions
 Planager actions are written as React components. To create a new action, you must copy the action template, add your custom code, and import it into the action loader.
 
 1. Make a copy of `Template.js` and it with your custom action name. Note that React requires components to be named in PascalCase (camelCase with the first letter capitalized). Make sure to also rename the `Template` class in the template to your action name.
