@@ -1,0 +1,4 @@
+- What are different ways to express control flow logic?
+- How do we capture provenance?
+- What does feedback look like?
+- How do we represent physical objects vs digital info, and how to document changes to physical objects (like the volume of liquid in a well)?
