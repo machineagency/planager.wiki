@@ -1,1 +1,1 @@
-Welcome to the planager wiki!
+Welcome to the Planager wiki!
