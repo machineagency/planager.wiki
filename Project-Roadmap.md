@@ -1,6 +1,0 @@
-- Started as a research project, Machine Agency + Aquarium
-- initial focus on lab automation
-- move to include fabrication
-- experiment with different action layout formats, not only node-based
-- get it in front of people, user studies
-- eventually maintain an open-source project that encourages people to submit their own actions
